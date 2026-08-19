@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>VaultOfCodes | Careers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        Vault<span>Of</span>Codes
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+            About
+        </a>
+
+        <a href="career.html" class="active">
+            Careers
+        </a>
+
+    </nav>
+
+    <a href="#jobs" class="nav-btn">
+        Opportunities
+    </a>
+
+</header>
+
+
+<!-- ================= CAREER HERO ================= -->
+
+<section class="career-hero">
+
+    <div>
+
+        <p class="small-heading">
+            CAREER PORTAL
+        </p>
+
+        <h1>
+            Build your career
+            <span>with us.</span>
+        </h1>
+
+        <p>
+            Explore jobs and internship opportunities,
+            learn new skills and grow with VaultOfCodes.
+        </p>
+
+        <a href="#jobs" class="primary-btn">
+            Explore Opportunities
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= JOB SECTION ================= -->
+
+<section class="career-section" id="jobs">
+
+    <div class="section-title">
+
+        <p>OPEN POSITIONS</p>
+
+        <h2>
+            Find your next <span>opportunity.</span>
+        </h2>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by job title, skills or department..."
+        >
+
+    </div>
+
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <button
+            class="filter-btn active"
+            data-type="All">
+            All Opportunities
+        </button>
+
+        <button
+            class="filter-btn"
+            data-type="Job">
+            Jobs
+        </button>
+
+        <button
+            class="filter-btn"
+            data-type="Internship">
+            Internships
+        </button>
+
+    </div>
+
+
+    <div class="advanced-filters">
+
+        <select id="departmentFilter">
+
+            <option value="All">
+                All Departments
+            </option>
+
+            <option value="Development">
+                Development
+            </option>
+
+            <option value="Design">
+                Design
+            </option>
+
+            <option value="Marketing">
+                Marketing
+            </option>
+
+        </select>
+
+
+        <select id="modeFilter">
+
+            <option value="All">
+                All Work Modes
+            </option>
+
+            <option value="Remote">
+                Remote
+            </option>
+
+            <option value="On-site">
+                On-site
+            </option>
+
+            <option value="Hybrid">
+                Hybrid
+            </option>
+
+        </select>
+
+
+        <select id="locationFilter">
+
+            <option value="All">
+                All Locations
+            </option>
+
+            <option value="Remote">
+                Remote
+            </option>
+
+            <option value="India">
+                India
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <!-- LOADING -->
+
+    <div id="loading" class="loading">
+
+        <div class="loader"></div>
+
+        <p>
+            Loading opportunities...
+        </p>
+
+    </div>
+
+
+    <!-- ERROR -->
+
+    <div id="errorMessage" class="state-message error">
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        <h3>
+            Unable to load opportunities
+        </h3>
+
+        <p>
+            Please try again later.
+        </p>
+
+        <button id="retryBtn">
+            Try Again
+        </button>
+
+    </div>
+
+
+    <!-- EMPTY -->
+
+    <div id="emptyMessage" class="state-message">
+
+        <i class="fa-solid fa-folder-open"></i>
+
+        <h3>
+            No opportunities found
+        </h3>
+
+        <p>
+            No opportunities are currently available.
+            Please check back soon.
+        </p>
+
+    </div>
+
+
+    <!-- JOB CARDS -->
+
+    <div id="jobContainer" class="job-grid"></div>
+
+
+</section>
+
+
+<!-- ================= DETAILS MODAL ================= -->
+
+<div id="detailsModal" class="modal">
+
+    <div class="modal-content">
+
+        <button
+            class="close-modal"
+            id="closeModal">
+            &times;
+        </button>
+
+        <div id="modalContent"></div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        Vault<span>Of</span>Codes
+    </div>
+
+    <p>
+        Build skills. Create opportunities. Grow together.
+    </p>
+
+    <div class="socials">
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 VaultOfCodes. All rights reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
